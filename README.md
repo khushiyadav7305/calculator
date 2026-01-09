@@ -1,40 +1,40 @@
-# include <iostream>
-using namespace std;
+# 🧮 Calculator App
 
-int main() {
+A simple and responsive calculator built to perform basic arithmetic operations with a clean and user-friendly interface.
 
-  char op;
-  float num1, num2;
+---
 
-  cout << "Enter operator: +, -, *, /: ";
-  cin >> op;
+## 📌 Features
+- Addition, Subtraction, Multiplication, Division
+- Clear and responsive UI
+- Keyboard-friendly operations (optional if implemented)
+- Error handling for invalid inputs
 
-  cout << "Enter two operands: ";
-  cin >> num1 >> num2;
+---
 
-  switch(op) {
+## 🛠️ Tech Stack
+- HTML
+- CSS
+- JavaScript
 
-    case '+':
-      cout << num1 << " + " << num2 << " = " << num1 + num2;
-      break;
+---
 
-    case '-':
-      cout << num1 << " - " << num2 << " = " << num1 - num2;
-      break;
+## 🚀 Live Demo
+🔗 https://your-live-link-here  
+*(Replace with GitHub Pages / Netlify link)*
 
-    case '*':
-      cout << num1 << " * " << num2 << " = " << num1 * num2;
-      break;
+---
 
-    case '/':
-      cout << num1 << " / " << num2 << " = " << num1 / num2;
-      break;
+## 📂 Project Structure
+calculator/
+│── index.html
+│── style.css
+│── script.js
 
-    default:
-      // If the operator is other than +, -, * or /, error message is shown
-      cout << "Error! operator is not correct";
-      break;
-  }
 
-  return 0;
-}
+---
+
+## 🧠 How It Works
+- User inputs numbers using buttons
+- JavaScript handles calculations based on selected operators
+- Result is displayed instantly on the screen
