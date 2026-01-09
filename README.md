@@ -19,9 +19,7 @@ A simple and responsive calculator built to perform basic arithmetic operations 
 
 ---
 
-## 🚀 Live Demo
-🔗 https://your-live-link-here  
-*(Replace with GitHub Pages / Netlify link)*
+## 🚀ScreenShots
 
 ---
 
